@@ -1,1 +1,0 @@
-![Logo](https://github.com/ttimot24/HorizontCMS/blob/master/resources/logo.png)
