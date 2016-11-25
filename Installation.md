@@ -1,4 +1,5 @@
-##Install via console with artisan.
+##Install via console 
+####with artisan.
 
   1. Download the CMS
   2. Navigate to the app root folder and run ```composer install```
