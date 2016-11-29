@@ -1,7 +1,6 @@
 ##Browser
-####The browser installer still in development.
 
-After downloading and copying to the server, head to your domain. HorizontCMS can recognize if not installed yet, and redirects you to the installer. Follow the instructions, add the required credentials and you're done.
+After downloading and copying to the server, navigate to the app root folder and run ```composer install```. Then head to your domain. HorizontCMS can recognize if not installed yet, and redirects you to the installer. Follow the instructions, add the required credentials and you're done.
 
 ##Console 
 ####with artisan.
