@@ -10,3 +10,14 @@ After downloading and copying the files to the server, navigate to the app root 
   3. Run ```php artisan horizontcms:install```
   4. Enter the required database and administrator informations.
   5. You're finished.
+
+##Manually
+  
+You can manually install the CMS with Laravel's database migrate and seed.
+Run the following commands:
+  1. ```composer install```
+  2. ```php artisan key:generate```
+  3. ```php artisan migrate```
+  4. ```php artisan db:seed``` 
+
+After these steps you have to insert and admin user into the ```user``` table in databse.
