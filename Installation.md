@@ -20,4 +20,4 @@ Run the following commands:
   3. ```php artisan migrate```
   4. ```php artisan db:seed``` 
 
-After these steps you have to insert and admin user into the ```user``` table in databse.
+After these steps you have to insert an admin user into the ```user``` table in databse.
