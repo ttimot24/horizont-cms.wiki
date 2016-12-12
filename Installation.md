@@ -11,7 +11,7 @@ After downloading and copying the files to the server, navigate to the app root 
   4. Enter the required database and administrator informations.
   5. You're finished.
 
-##Manually
+##Manually (advanced)
   
 You can manually install the CMS with Laravel's database migrate and seed.
 Run the following commands:
