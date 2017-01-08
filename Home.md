@@ -4,4 +4,5 @@
 ##Table of contents
 
 * [**Installation**](https://github.com/ttimot24/HorizontCMS/wiki/Installation)
+* [**Upgrade**](https://github.com/ttimot24/HorizontCMS/wiki/Upgrade)
 * [**Themes**](https://github.com/ttimot24/HorizontCMS/wiki/Themes)
