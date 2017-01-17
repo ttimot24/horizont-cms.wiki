@@ -2,6 +2,8 @@
 
 Plugins are in the plugins dir. The plugin dir should be PSR-2 compatible, because the system loads the plugin by namespace. The plugin should contain a `theme_info.xml` file and `Register.php` file.
 
+You always have to install the plugin to be able to use it. The installer will run the plugin `migration` and `seeding` from the plugin's `database` folder. Plugins are executed only if their status is active.
+
 ###Plugin Register file.
 In the Register.php file you can specify components that the system should load automatically. 
 
@@ -20,4 +22,23 @@ public static function navigation(){
 					]
 		];
 }
+</pre>
+
+
+####Hooking
+
+Laravel eventing is so powerful. HorizontCMS grabs this tool to be able to extend the core functions with plugins. You can register listeners for any of the events.
+
+ 
+**Example:**
+<pre>
+
+public static function eventHooks(){
+		return [
+			'ExampleEvent' => [
+				          'Plugin\GoogleMaps\App\Listeners\ExampleListener@exampleMethod',
+			        ]
+		];
+}
+
 </pre>
