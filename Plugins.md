@@ -15,7 +15,7 @@ In the Register.php file you can specify components that the system should load 
 ####Extending the menu
 In `Register.php` create a `public static` method called `navigation`. It must return an `array` with the menu items information.
 
-**For example:**
+**Example:**
 
 <pre>
 public static function navigation(){
