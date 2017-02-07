@@ -30,7 +30,7 @@ public static function navigation(){
 </pre>
 
 
-####Hooking
+####Hooks
 
 Laravel eventing is so powerful. HorizontCMS grabs this tool to be able to extend the core functions with plugins. You can register listeners for any of the events.
 
@@ -45,5 +45,30 @@ public static function eventHooks(){
 			        ]
 		];
 }
+
+</pre>
+
+
+####Frontend Widgets
+
+You can register frontend widgets. Than you can resolve them with {[plugin_name]} from a singlepage.
+
+**Example:**
+
+<pre>
+
+	public static function widget(){
+		
+	   return view('plugin::widget.widget',[
+						'locations' => \Plugin\GoogleMaps\App\Model\Location::all(),
+					    'api_key' => \Settings::get('gmaps_api_key'),
+						'zoom' => \Settings::get('gmaps_zoom'),
+						'type' => \Settings::get('gmaps_type'),
+						'animation' => 'BOUNCE',
+										]);
+
+
+		//return "Try mee too!";
+	} 
 
 </pre>
