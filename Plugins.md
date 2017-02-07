@@ -22,7 +22,7 @@ public static function navigation(){
 		return [
 			'googlemaps' => [
 					'label' => 'Google Maps',
-					'url' => 'admin/plugin/run/googlemaps',
+					'url' => plugin_link('googlemaps/start/index'),
 					'submenu_of' => 'pages'
 					]
 		];
