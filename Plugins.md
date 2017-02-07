@@ -17,7 +17,7 @@ In `Register.php` create a `public static` method called `navigation`. It must r
 
 **Example:**
 
-<pre>
+```php
 public static function navigation(){
 		return [
 			'googlemaps' => [
@@ -27,7 +27,7 @@ public static function navigation(){
 					]
 		];
 }
-</pre>
+```
 
 
 ####Hooks
@@ -36,7 +36,7 @@ Laravel eventing is so powerful. HorizontCMS grabs this tool to be able to exten
 
  
 **Example:**
-<pre>
+```php
 
 public static function eventHooks(){
 		return [
@@ -46,16 +46,16 @@ public static function eventHooks(){
 		];
 }
 
-</pre>
+```
 
 
 ####Frontend Widgets
 
-You can register frontend widgets. Than you can resolve them with {[plugin_name]} from a singlepage.
+You can register frontend widgets. Than you can resolve them with {[plugin_name]} from a single page. You can return blade views and strings too.
 
 **Example:**
 
-<pre>
+```php
 
 	public static function widget(){
 		
@@ -71,4 +71,4 @@ You can register frontend widgets. Than you can resolve them with {[plugin_name]
 		//return "Try mee too!";
 	} 
 
-</pre>
+```
