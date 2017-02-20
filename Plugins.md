@@ -32,7 +32,7 @@ public static function navigation(){
 
 ####Hooks
 
-Laravel eventing is so powerful. HorizontCMS grabs this tool to be able to extend the core functions with plugins. You can register listeners for any of the events.
+Laravel eventing is powerful. HorizontCMS grabs this tool to be able to extend the core functions with plugins. You can register listeners for any of the events.
 
  
 **Example:**
@@ -51,7 +51,7 @@ public static function eventHooks(){
 
 ####Frontend Widgets
 
-You can register frontend widgets. Than you can resolve them with {[plugin_name]} from a single page. You can return blade views and strings too.
+You can register frontend widgets. Than you can resolve them with ```{[plugin_name]}``` shortcode from a single page. You can return blade views and strings too.
 
 **Example:**
 
