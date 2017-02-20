@@ -1,6 +1,6 @@
 ##Browser
 
-Log in to the CMS. If the automatic update check is enabled (settings->admin area), you'll see a notification on the dashboard if a new upgrade is available. Click on **update now**. You'll get in to the Upgrade center, click on **install all** and you're done. You can go to the update center through the sttings too.
+Log in to the CMS. If the automatic update check is enabled (settings->admin area), you'll see a notification on the dashboard if a new upgrade is available. Click on **update now**. You'll get in to the Upgrade center, click on **install all** and you're done. You can go to the update center through the settings too.
 
 ##Console 
 ####with artisan.
