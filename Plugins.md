@@ -1,3 +1,7 @@
+###Sample plugin
+
+ [GoogleMaps](https://github.com/ttimot24/hcms-gmaps-plugin)
+
 ###Plugin structure
 
 Plugins are in the plugins dir. The plugin dir should be PSR-2 compatible, because the system loads the plugin by namespace. The plugin should contain a `theme_info.xml` file and `Register.php` file.
