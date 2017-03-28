@@ -1,4 +1,4 @@
-###Theme structure
+### Theme structure
 
 The themes are under the /themes folder. By default there are two theme engine: Laravel's blade(in development) and HcmsPHP. You can choose the engine in your theme config.php file eg: `'theme_engine' => 'hcms'`. HcmsPHP is a PHP code which has website helpers.
  
