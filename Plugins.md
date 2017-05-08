@@ -26,7 +26,7 @@ public static function navigation(){
 		return [
 			'googlemaps' => [
 					'label' => 'Google Maps',
-					'url' => plugin_link('googlemaps/start/index'),
+					'url' => plugin_link('google-maps/start/index'),
 					'submenu_of' => 'pages'
 					]
 		];
