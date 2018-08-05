@@ -76,3 +76,13 @@ You can register frontend widgets. Than you can resolve them with ```{[plugin_na
 	} 
 
 ```
+#### JavaScript plugins in themes
+
+You can inject JavaScript into the theme with the following code in the <head> section:
+
+```php
+   <head>
+   ....
+   <?php Website::jsPlugins(); ?>
+   </head>
+```
