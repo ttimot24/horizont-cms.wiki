@@ -7,3 +7,4 @@
 * [**Upgrade**](https://github.com/ttimot24/HorizontCMS/wiki/Upgrade)
 * [**Themes**](https://github.com/ttimot24/HorizontCMS/wiki/Themes)
 * [**Plugins**](https://github.com/ttimot24/HorizontCMS/wiki/Plugins)
+* [**CLI**](https://github.com/ttimot24/HorizontCMS/wiki/CLI)
