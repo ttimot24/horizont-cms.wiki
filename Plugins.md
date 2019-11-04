@@ -4,7 +4,7 @@
 
 ### Plugin structure
 
-Plugins are in the plugins dir. The plugin dir should be PSR-2 compatible, because the system loads the plugin by namespace. The plugin should contain a `theme_info.xml` file and `Register.php` file.
+Plugins are in the plugins dir. The plugin dir should be PSR-2 compatible, because the system loads the plugin by namespace. The plugin should contain a `plugin_info.xml` file and `Register.php` file.
 
 You always have to install the plugin to be able to use it. The installer will run the plugin `migration` and `seeding` from the plugin's `database` folder. Plugins are executed only if their status is active.
 
