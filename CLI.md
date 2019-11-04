@@ -1,8 +1,8 @@
 # CLI
 
 Commands:
-   - horizontcms:install {--driver=} {--database=}
-   - horizontcms:plugin {--install} {--uninstall} {--activate} {--deactivate} {--download} {--remove} {plugin}
-   - horizontcms:theme {--set} {theme}
-   - horizontcms:upgrade
-   - horizontcms:version  
+   - hcms:install {--driver=} {--database=}
+   - hcms:plugin {--install} {--uninstall} {--activate} {--deactivate} {--download} {--remove} {plugin}
+   - hcms:theme {--set} {theme}
+   - hcms:upgrade
+   - hcms:version  
