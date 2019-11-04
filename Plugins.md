@@ -1,3 +1,7 @@
+### Plugin Development
+
+For plugin development, we recommend to use **DeveloperKit** plugin. It can be downloaded from HCMS Store on the plugin page.
+
 ### Sample plugin
 
  [GoogleMaps](https://github.com/ttimot24/hcms-gmaps-plugin)
