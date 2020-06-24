@@ -5,4 +5,4 @@ Log in to the CMS. If the automatic update check is enabled (settings->admin are
 ## Console 
 #### with artisan.
 
-In terminal navigate to the root folder and run php artisan `horizontcms:upgrade`. If an upgrade is available it will be installed. You're done.
+In terminal navigate to the root folder and run php artisan `hcms:upgrade`. If an upgrade is available it will be installed. You're done.
