@@ -7,6 +7,7 @@ After downloading and copying the files to the server, navigate to the app root 
 
   1. Download the CMS
   2. Navigate to the app root folder and run ```composer install```
+     * For development purposes run ```npm install``` and ```npm run dev```
   3. Run ```php artisan horizontcms:install```
   4. Enter the required database and administrator informations.
   5. You're finished.
